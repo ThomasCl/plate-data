@@ -1,10 +1,10 @@
-# Plate data — generated Monday 2026-12-07 15:22 (Europe/Brussels)
+# Plate data — generated Monday 2026-12-07 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (14 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (6 rows).
-- `workouts.csv`: every logged gym set from Hevy (0 rows).
+- `food_log.csv`: every logged food item, last 180 days (12 rows).
+- `workouts.csv`: every logged gym set from Hevy (113 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 
 ## Profile and targets
@@ -12,64 +12,91 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - birth_year: 2001
 - height_cm: 183
 - goal: lose weight, retain muscle
-- Daily targets: 2200 kcal, protein 150 g, carbs 220 g, fat 70 g
-- Weight goal: -0.25 kg/week
+- Daily targets: 2150 kcal, protein 150 g, carbs 230 g, fat 70 g
+- Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
 - Fully logged days: 0, weigh-ins: 0, avg intake: ? kcal, weight trend: ? kg/week
 - Estimated maintenance: 2705 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
-- Suggested target for the goal rate: 2450 kcal (current target 2200)
+- Suggested target for the goal rate: 2150 kcal (current target 2150)
+
+Creatine (9 g/day planned): taken on 1 of the last 14 days, 1 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
-### 2026-12-07 (Mon) — 605 / 2200 kcal, P 27 C 56 F 28 — weight 84.2, body_fat 18.3, steps 1045, active_kcal 70.64, resting_kcal 772.7, sleep_h 5.6, resting_hr 48, hrv 83.51
+### 2026-12-07 (Mon) — 1558 / 2150 kcal, P 82 C 99 F 90 — weight 84.2, body_fat 18.3, steps 5894, active_kcal 558.49, resting_kcal 1793.22, sleep_h 5.6, resting_hr 47, hrv 81.35 — creatine 9 g
 - lunch: Yaourt nature / Natuuryoghurt / Naturjoghurt 200 g (188 kcal, P 7); Myrtilles 100 g (52 kcal, P 1); Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni 60 g (249 kcal, P 13)
-- snack: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0)
-### 2026-12-06 (Sun) — 0 / 2200 kcal, P 0 C 0 F 0
+- dinner (dinner at home, cook not noted): Gratin dauphinois 100 g (130 kcal, P 2); Aardappelpuree 100 g (95 kcal, P 2); Varken/kalfsgehakt (rauw) 200 g (460 kcal, P 36); Emmental geraspt 50 g (190 kcal, P 14)
+- snack: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Myrtilles 150 g (78 kcal, P 1); Banane 100 g (0 kcal, P 0)
+### 2026-12-06 (Sun) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-05 (Sat) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-12-05 (Sat) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-04 (Fri) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-12-04 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-03 (Thu) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-12-03 (Thu) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-02 (Wed) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-12-02 (Wed) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-01 (Tue) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-12-01 (Tue) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-30 (Mon) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-11-30 (Mon) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-29 (Sun) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-11-29 (Sun) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-28 (Sat) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-11-28 (Sat) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-27 (Fri) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-11-27 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-26 (Thu) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-11-26 (Thu) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-25 (Wed) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-11-25 (Wed) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-24 (Tue) — 0 / 2200 kcal, P 0 C 0 F 0
+### 2026-11-24 (Tue) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | 1/1 | 605 | 27 | 84.2 | 1045 | 5.6 | 48 | 84 |
+| 2026-12-07 | 1/1 | 1558 | 82 | 84.2 | 5894 | 5.6 | 47 | 81 |
 | 2026-11-30 | 0/7 | – | – | – | – | – | – | – |
 | 2026-11-23 | 0/6 | – | – | – | – | – | – | – |
 
 
-No gym workouts imported yet.
+Gym workouts, last 14 days (warm-ups excluded, weights in kg):
+2026-11-30 17:37 Push (48.0 min, volume 3366 kg)
+  - Bench Press (Barbell): 80x7, 80x8, 80x5
+  - Incline Bench Press (Dumbbell): 24x8, 24x6, 24x7
+  - Cable Fly Crossovers: 4x20, 6x18, 6x14
+  - Overhead Triceps Extension (Cable): 16x14, 16x16, 16x12
+  - Triceps Pushdown: 14x7, 10x10, 10x12
+2026-12-01 19:49 Pull (84.0 min, volume 2434 kg)
+  - Seated Cable Row - V Grip (Cable): 20x14, 30x14, 40x10
+  - Rear Delt Reverse Fly (Cable): 4x9, 2x11, 2x11
+  - Seated Incline Curl (Dumbbell): 10x10, 10x7, 10x6
+  - Hammer Curl (Dumbbell): 10x10, 10x11, 10x7
+  - Behind the Back Curl (Cable): 4x7, 4x9, 4x10
+  - Hammer Curl (Cable): 18x10, 18x11, 18x9
+  - Preacher Curl (Dumbbell): 10x10
+Workouts in last 8 weeks: 2
+Estimated 1RM trend per session, last 8 weeks (date: kg):
+  - Behind the Back Curl (Cable): 12-01: 5
+  - Bench Press (Barbell): 11-30: 101
+  - Hammer Curl (Cable): 12-01: 25
+  - Hammer Curl (Dumbbell): 12-01: 14
+  - Incline Bench Press (Dumbbell): 11-30: 30
+  - Overhead Triceps Extension (Cable): 11-30: 22
+  - Preacher Curl (Dumbbell): 12-01: 13
 
-Workouts in the last 4 weeks: 0. Full set-by-set history is in `workouts.csv`.
+Workouts in the last 4 weeks: 2. Full set-by-set history is in `workouts.csv`.
 
 ## Most-used saved foods (per 100 g/ml)
+- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 2x
 - Yaourt nature / Natuuryoghurt / Naturjoghurt (Oikos): 94 kcal, P 3.4, C 4.4, F 7, serving 100 g — logged 1x
-- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 1x
 - Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni (Quaker): 416 kcal, P 21, C 35, F 17, serving 30 g — logged 1x
 - Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 1x
 - lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 1x
 - Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 1x
+- Banane (Delhaize): 0 kcal, P 0, C 0, F 0 — logged 1x
 
 ## Saved meals
 - Coffee home: 116 kcal, P 7 per portion
