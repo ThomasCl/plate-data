@@ -1,10 +1,10 @@
-# Plate data — generated Tuesday 2026-12-08 23:45 (Europe/Brussels)
+# Plate data — generated Wednesday 2026-12-09 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (14 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (26 rows).
-- `workouts.csv`: every logged gym set from Hevy (113 rows).
+- `food_log.csv`: every logged food item, last 180 days (30 rows).
+- `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 
 ## Profile and targets
@@ -16,13 +16,15 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 1, weigh-ins: 1, avg intake: 1558 kcal, weight trend: ? kg/week
-- Estimated maintenance: 2705 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
+- Fully logged days: 2, weigh-ins: 1, avg intake: 2337 kcal, weight trend: ? kg/week
+- Estimated maintenance: 2681 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 2 of the last 14 days, 2 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 3 of the last 14 days, 3 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-09 (Wed) — 941 / 2150 kcal, P 44 C 122 F 28 — weight 82.5, body_fat 17.4, steps 746, active_kcal 43.74, resting_kcal 619.8, sleep_h 4.48, hrv 69.61 — creatine 9 g
+- lunch: Witte rijst (gekookt) 250 g (325 kcal, P 7); Thaise groene curry met kip 300 g (375 kcal, P 27); Volkoren brood 100 g (240 kcal, P 10); Coca-Cola Zero 330 g (1 kcal, P 0)
 ### 2026-12-08 (Tue) — 3115 / 2150 kcal, P 147 C 273 F 160 — creatine 9 g
 - lunch: Coca-Cola Zero 330 g (1 kcal, P 0); Volkoren brood 70 g (168 kcal, P 7); Varken/kalfsgehakt (rauw) 200 g (460 kcal, P 36); Gratin dauphinois 100 g (130 kcal, P 2); Aardappelpuree 100 g (95 kcal, P 2); Emmental geraspt 50 g (190 kcal, P 14)
 - dinner: Coca-Cola 330 g (139 kcal, P 0); Kippengehakt (rauw) 333 g (500 kcal, P 60); Gratin dauphinois 333 g (433 kcal, P 8); Aardappelpuree 200 g (190 kcal, P 4)
@@ -53,15 +55,13 @@ Creatine (9 g/day planned): taken on 2 of the last 14 days, 2 of the last 28. Da
 - nothing logged
 ### 2026-11-26 (Thu) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-25 (Wed) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | 2/2 | 2337 | 115 | 84.2 | 5894 | 5.6 | 47 | 81 |
+| 2026-12-07 | 3/3 | 1872 | 91 | 83.3 | 3320 | 5.0 | 47 | 75 |
 | 2026-11-30 | 0/7 | – | – | – | – | – | – | – |
-| 2026-11-23 | 0/5 | – | – | – | – | – | – | – |
+| 2026-11-23 | 0/4 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
@@ -79,17 +79,23 @@ Gym workouts, last 14 days (warm-ups excluded, weights in kg):
   - Behind the Back Curl (Cable): 4x7, 4x9, 4x10
   - Hammer Curl (Cable): 18x10, 18x11, 18x9
   - Preacher Curl (Dumbbell): 10x10
-Workouts in last 8 weeks: 2
+2026-12-07 18:08 Push (42.0 min, volume 3580 kg)
+  - Bench Press (Barbell): 80x10, 84x7, 84x5
+  - Incline Bench Press (Dumbbell): 24x7, 24x8, 24x7
+  - Cable Fly Crossovers: 6x16, 6x18, 6x16
+  - Overhead Triceps Extension (Cable): 16x20, 16x12, 16x7
+  - Triceps Pushdown: 10x11, 10x11, 10x10
+Workouts in last 8 weeks: 3
 Estimated 1RM trend per session, last 8 weeks (date: kg):
+  - Bench Press (Barbell): 11-30: 101, 12-07: 107
+  - Incline Bench Press (Dumbbell): 11-30: 30, 12-07: 30
+  - Overhead Triceps Extension (Cable): 11-30: 22, 12-07: 22
+  - Triceps Pushdown: 11-30: 17, 12-07: 14
   - Behind the Back Curl (Cable): 12-01: 5
-  - Bench Press (Barbell): 11-30: 101
   - Hammer Curl (Cable): 12-01: 25
   - Hammer Curl (Dumbbell): 12-01: 14
-  - Incline Bench Press (Dumbbell): 11-30: 30
-  - Overhead Triceps Extension (Cable): 11-30: 22
-  - Preacher Curl (Dumbbell): 12-01: 13
 
-Workouts in the last 4 weeks: 2. Full set-by-set history is in `workouts.csv`.
+Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 
 ## Most-used saved foods (per 100 g/ml)
 - Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 2x
@@ -100,7 +106,9 @@ Workouts in the last 4 weeks: 2. Full set-by-set history is in `workouts.csv`.
 - Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 1x
 - Banane (Delhaize): 0 kcal, P 0, C 0, F 0 — logged 1x
 - Coca-Cola (Coca-Cola): 42 kcal, P 0, C 10.6, F 0, serving 330 g — logged 1x
+- Cappuccino (halfvolle melk): 37 kcal, P 2.5, C 3.7, F 1.3, serving 1 g — logged 0x
 
 ## Saved meals
 - Coffee home: 116 kcal, P 7 per portion
+- Work cappuccino: 0 kcal, P 0 per portion
 - Yoghurt: 489 kcal, P 20 per portion
