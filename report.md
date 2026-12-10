@@ -1,9 +1,9 @@
-# Plate data — generated Wednesday 2026-12-09 23:45 (Europe/Brussels)
+# Plate data — generated Thursday 2026-12-10 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (14 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (30 rows).
+- `food_log.csv`: every logged food item, last 180 days (44 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 
@@ -16,18 +16,22 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 2, weigh-ins: 1, avg intake: 2337 kcal, weight trend: ? kg/week
+- Fully logged days: 3, weigh-ins: 2, avg intake: 2107 kcal, weight trend: -5.95 kg/week
 - Estimated maintenance: 2681 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 3 of the last 14 days, 3 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 4 of the last 14 days, 4 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
-### 2026-12-09 (Wed) — 941 / 2150 kcal, P 44 C 122 F 28 — weight 82.5, body_fat 17.4, steps 746, active_kcal 43.74, resting_kcal 619.8, sleep_h 4.48, hrv 69.61 — creatine 9 g
+### 2026-12-10 (Thu) — 3140 / 2150 kcal, P 168 C 267 F 153 — body_fat 17.4, steps 1996, active_kcal 76.2, resting_kcal 779.68, sleep_h 4.68, resting_hr 49, hrv 81.09 — creatine 9 g
+- lunch: Camembert uit de oven 250 g (750 kcal, P 50); Meergranenbrood 60 g (153 kcal, P 6); Gebakken krieltjes 200 g (240 kcal, P 4); Rauwe ham 60 g (150 kcal, P 16); Gekookte ham 75 g (86 kcal, P 14); Mortadella 40 g (124 kcal, P 6); Chorizo 15 g (68 kcal, P 4); Coca-Cola 330 g (139 kcal, P 0)
+- dinner (dinner out): McDonald's hamburger 300 g (750 kcal, P 38); McDonald's Chicken McNuggets 150 g (382 kcal, P 22); McDonald's milkshake (klein) 270 g (297 kcal, P 8)
+### 2026-12-09 (Wed) — 1648 / 2150 kcal, P 75 C 220 F 48 — weight 82.5, body_fat 17.4, steps 746, active_kcal 43.74, resting_kcal 619.8, sleep_h 4.48, hrv 69.61 — creatine 9 g
 - lunch: Witte rijst (gekookt) 250 g (325 kcal, P 7); Thaise groene curry met kip 300 g (375 kcal, P 27); Volkoren brood 100 g (240 kcal, P 10); Coca-Cola Zero 330 g (1 kcal, P 0)
+- dinner (dinner out): Witte rijst (gekookt) 200 g (260 kcal, P 5); Thaise groene curry met kip 250 g (312 kcal, P 22); Zoete aardappel (gekookt) 150 g (135 kcal, P 3)
 ### 2026-12-08 (Tue) — 3115 / 2150 kcal, P 147 C 273 F 160 — creatine 9 g
 - lunch: Coca-Cola Zero 330 g (1 kcal, P 0); Volkoren brood 70 g (168 kcal, P 7); Varken/kalfsgehakt (rauw) 200 g (460 kcal, P 36); Gratin dauphinois 100 g (130 kcal, P 2); Aardappelpuree 100 g (95 kcal, P 2); Emmental geraspt 50 g (190 kcal, P 14)
-- dinner: Coca-Cola 330 g (139 kcal, P 0); Kippengehakt (rauw) 333 g (500 kcal, P 60); Gratin dauphinois 333 g (433 kcal, P 8); Aardappelpuree 200 g (190 kcal, P 4)
+- dinner (dinner at home, cook not noted): Coca-Cola 330 g (139 kcal, P 0); Kippengehakt (rauw) 333 g (500 kcal, P 60); Gratin dauphinois 333 g (433 kcal, P 8); Aardappelpuree 200 g (190 kcal, P 4)
 - snack: Cappuccino (halfvolle melk) 180 g (67 kcal, P 4); Melkchocolade 100 g (540 kcal, P 7); Peer 170 g (97 kcal, P 1); Banaan 120 g (107 kcal, P 1)
 ### 2026-12-07 (Mon) — 1558 / 2150 kcal, P 82 C 99 F 90 — weight 84.2, body_fat 18.3, steps 5894, active_kcal 558.49, resting_kcal 1793.22, sleep_h 5.6, resting_hr 47, hrv 81.35 — creatine 9 g
 - lunch: Yaourt nature / Natuuryoghurt / Naturjoghurt 200 g (188 kcal, P 7); Myrtilles 100 g (52 kcal, P 1); Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni 60 g (249 kcal, P 13)
@@ -53,15 +57,13 @@ Creatine (9 g/day planned): taken on 3 of the last 14 days, 3 of the last 28. Da
 - nothing logged
 ### 2026-11-27 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-26 (Thu) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | 3/3 | 1872 | 91 | 83.3 | 3320 | 5.0 | 47 | 75 |
+| 2026-12-07 | 4/4 | 2365 | 118 | 83.3 | 2879 | 4.9 | 48 | 77 |
 | 2026-11-30 | 0/7 | – | – | – | – | – | – | – |
-| 2026-11-23 | 0/4 | – | – | – | – | – | – | – |
+| 2026-11-23 | 0/3 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
@@ -99,13 +101,13 @@ Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 
 ## Most-used saved foods (per 100 g/ml)
 - Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 2x
+- Coca-Cola (Coca-Cola): 42 kcal, P 0, C 10.6, F 0, serving 330 g — logged 2x
 - Yaourt nature / Natuuryoghurt / Naturjoghurt (Oikos): 94 kcal, P 3.4, C 4.4, F 7, serving 100 g — logged 1x
 - Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni (Quaker): 416 kcal, P 21, C 35, F 17, serving 30 g — logged 1x
 - Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 1x
 - lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 1x
 - Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 1x
 - Banane (Delhaize): 0 kcal, P 0, C 0, F 0 — logged 1x
-- Coca-Cola (Coca-Cola): 42 kcal, P 0, C 10.6, F 0, serving 330 g — logged 1x
 - Cappuccino (halfvolle melk): 37 kcal, P 2.5, C 3.7, F 1.3, serving 1 g — logged 0x
 
 ## Saved meals
