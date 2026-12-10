@@ -29,3 +29,17 @@ date,meal,name,grams,kcal,protein,carbs,fat,fiber,sugar,salt
 2026-12-09,lunch,Thaise groene curry met kip,300.0,375.0,27.0,12.0,24.0,3.0,7.5,2.1
 2026-12-09,lunch,Volkoren brood,100.0,240.0,10.0,40.0,3.0,7.0,3.0,1.1
 2026-12-09,lunch,Coca-Cola Zero,330.0,0.99,0.0,0.0,0.0,0.0,0.0,0.07
+2026-12-09,dinner,Witte rijst (gekookt),200.0,260.0,5.4,56.0,0.6,0.8,0.2,0.0
+2026-12-09,dinner,Thaise groene curry met kip,250.0,312.5,22.5,10.0,20.0,2.5,6.25,1.75
+2026-12-09,dinner,Zoete aardappel (gekookt),150.0,135.0,3.0,31.5,0.15,4.95,9.75,0.15
+2026-12-10,lunch,Camembert uit de oven,250.0,750.0,50.0,1.25,60.0,0.0,1.25,4.0
+2026-12-10,lunch,Meergranenbrood,60.0,153.0,6.0,24.0,3.0,4.2,1.8,0.66
+2026-12-10,lunch,Gebakken krieltjes,200.0,240.0,4.0,38.0,8.0,4.0,2.0,0.6
+2026-12-10,lunch,Rauwe ham,60.0,150.0,16.2,0.3,9.0,0.0,0.0,3.3
+2026-12-10,lunch,Gekookte ham,75.0,86.25,14.25,0.75,3.0,0.0,0.75,1.5
+2026-12-10,lunch,Mortadella,40.0,124.0,6.0,0.4,10.8,0.0,0.2,0.8
+2026-12-10,lunch,Chorizo,15.0,68.25,3.6,0.3,5.85,0.0,0.15,0.6
+2026-12-10,lunch,Coca-Cola,330.0,138.6,0.0,34.98,0.0,0.0,34.98,0.0
+2026-12-10,dinner,McDonald's hamburger,300.0,750.0,37.5,93.0,25.5,6.0,18.0,3.6
+2026-12-10,dinner,McDonald's Chicken McNuggets,150.0,382.5,22.5,25.5,21.0,1.5,0.75,1.5
+2026-12-10,dinner,McDonald's milkshake (klein),270.0,297.0,8.1,48.6,7.29,0.0,43.2,0.32
