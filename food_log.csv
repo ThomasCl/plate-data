@@ -43,3 +43,12 @@ date,meal,name,grams,kcal,protein,carbs,fat,fiber,sugar,salt
 2026-12-10,dinner,McDonald's hamburger,300.0,750.0,37.5,93.0,25.5,6.0,18.0,3.6
 2026-12-10,dinner,McDonald's Chicken McNuggets,150.0,382.5,22.5,25.5,21.0,1.5,0.75,1.5
 2026-12-10,dinner,McDonald's milkshake (klein),270.0,297.0,8.1,48.6,7.29,0.0,43.2,0.32
+2026-12-11,lunch,Coca cola zero sugar,330.0,0.99,0.0,0.0,0.0,0.0,0.0,0.03
+2026-12-11,lunch,Kippenbrochette (gegrild),120.0,198.0,31.2,2.4,7.2,0.0,1.2,1.2
+2026-12-11,lunch,Gekookte krieltjes,300.0,240.0,6.0,51.0,0.3,4.5,2.4,0.9
+2026-12-11,lunch,Wortelen (gekookt),120.0,42.0,0.96,8.4,0.24,3.36,5.64,0.12
+2026-12-11,lunch,Bruine saus / jus,100.0,50.0,1.0,6.0,2.5,0.3,1.0,1.2
+2026-12-11,dinner,Spaghetti (gekookt),400.0,632.0,23.2,124.0,3.6,7.2,2.4,0.0
+2026-12-11,dinner,Bolognaisesaus,300.0,330.0,24.0,15.0,19.5,3.6,10.5,2.4
+2026-12-11,dinner,Rode wijn,150.0,127.5,0.15,3.9,0.0,0.0,0.9,0.0
+2026-12-11,dinner,Cappuccino (halfvolle melk),2.0,0.74,0.06,0.08,0.02,0.0,0.08,0.0
