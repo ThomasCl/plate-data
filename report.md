@@ -1,9 +1,9 @@
-# Plate data — generated Thursday 2026-12-10 23:45 (Europe/Brussels)
+# Plate data — generated Friday 2026-12-11 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (14 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (44 rows).
+- `food_log.csv`: every logged food item, last 180 days (53 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 
@@ -16,13 +16,16 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 3, weigh-ins: 2, avg intake: 2107 kcal, weight trend: -5.95 kg/week
+- Fully logged days: 4, weigh-ins: 2, avg intake: 2365 kcal, weight trend: -5.95 kg/week
 - Estimated maintenance: 2681 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 4 of the last 14 days, 4 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 5 of the last 14 days, 5 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-11 (Fri) — 1621 / 2150 kcal, P 87 C 211 F 33 — weight 82.5, body_fat 17.4, steps 447, active_kcal 20.06, resting_kcal 717.52, sleep_h 7.74, hrv 83.67 — creatine 9 g
+- lunch: Coca cola zero sugar 330 g (1 kcal, P 0); Kippenbrochette (gegrild) 120 g (198 kcal, P 31); Gekookte krieltjes 300 g (240 kcal, P 6); Wortelen (gekookt) 120 g (42 kcal, P 1); Bruine saus / jus 100 g (50 kcal, P 1)
+- dinner: Spaghetti (gekookt) 400 g (632 kcal, P 23); Bolognaisesaus 300 g (330 kcal, P 24); Rode wijn 150 g (128 kcal, P 0); Cappuccino (halfvolle melk) 2 g (1 kcal, P 0)
 ### 2026-12-10 (Thu) — 3140 / 2150 kcal, P 168 C 267 F 153 — body_fat 17.4, steps 1996, active_kcal 76.2, resting_kcal 779.68, sleep_h 4.68, resting_hr 49, hrv 81.09 — creatine 9 g
 - lunch: Camembert uit de oven 250 g (750 kcal, P 50); Meergranenbrood 60 g (153 kcal, P 6); Gebakken krieltjes 200 g (240 kcal, P 4); Rauwe ham 60 g (150 kcal, P 16); Gekookte ham 75 g (86 kcal, P 14); Mortadella 40 g (124 kcal, P 6); Chorizo 15 g (68 kcal, P 4); Coca-Cola 330 g (139 kcal, P 0)
 - dinner (dinner out): McDonald's hamburger 300 g (750 kcal, P 38); McDonald's Chicken McNuggets 150 g (382 kcal, P 22); McDonald's milkshake (klein) 270 g (297 kcal, P 8)
@@ -55,15 +58,13 @@ Creatine (9 g/day planned): taken on 4 of the last 14 days, 4 of the last 28. Da
 - nothing logged
 ### 2026-11-28 (Sat) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-27 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | 4/4 | 2365 | 118 | 83.3 | 2879 | 4.9 | 48 | 77 |
+| 2026-12-07 | 5/5 | 2217 | 112 | 83.1 | 2271 | 5.6 | 48 | 79 |
 | 2026-11-30 | 0/7 | – | – | – | – | – | – | – |
-| 2026-11-23 | 0/3 | – | – | – | – | – | – | – |
+| 2026-11-23 | 0/2 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
@@ -108,7 +109,8 @@ Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 - lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 1x
 - Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 1x
 - Banane (Delhaize): 0 kcal, P 0, C 0, F 0 — logged 1x
-- Cappuccino (halfvolle melk): 37 kcal, P 2.5, C 3.7, F 1.3, serving 1 g — logged 0x
+- Cappuccino (halfvolle melk): 37 kcal, P 2.5, C 3.7, F 1.3, serving 1 g — logged 1x
+- Coca cola zero sugar (Coca-Cola): 0 kcal, P 0, C 0, F 0, serving 330 g — logged 1x
 
 ## Saved meals
 - Coffee home: 116 kcal, P 7 per portion
