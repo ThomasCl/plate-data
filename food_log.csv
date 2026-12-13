@@ -64,3 +64,6 @@ date,meal,name,grams,kcal,protein,carbs,fat,fiber,sugar,salt
 2026-12-12,snack,Myrtilles,100.0,52.0,0.7,11.0,0.5,2.4,10.0,0.03
 2026-12-12,snack,Vanille-ijs,200.0,400.0,7.0,48.0,20.0,0.0,42.0,0.29
 2026-12-12,snack,Lotus Speculoos Belgische chocolade,22.0,109.34,1.19,15.0,4.84,0.44,8.71,0.16
+2026-12-13,breakfast,Appel,180.0,93.6,0.54,25.2,0.36,4.32,18.72,0.0
+2026-12-13,breakfast,Myrtilles,75.0,39.0,0.53,8.25,0.38,1.8,7.5,0.02
+2026-12-13,breakfast,Whey proteïnepoeder,30.0,117.0,23.4,2.1,1.8,0.0,1.5,0.15
