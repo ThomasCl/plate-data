@@ -1,4 +1,4 @@
-# Plate data — generated Sunday 2026-12-13 14:00 (Europe/Brussels)
+# Plate data — generated Sunday 2026-12-13 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
