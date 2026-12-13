@@ -1,9 +1,9 @@
-# Plate data — generated Saturday 2026-12-12 23:45 (Europe/Brussels)
+# Plate data — generated Sunday 2026-12-13 14:00 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (14 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (65 rows).
+- `food_log.csv`: every logged food item, last 180 days (68 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 
@@ -16,13 +16,15 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 5, weigh-ins: 3, avg intake: 2217 kcal, weight trend: -2.98 kg/week
+- Fully logged days: 6, weigh-ins: 3, avg intake: 2263 kcal, weight trend: -2.98 kg/week
 - Estimated maintenance: 2681 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
 Creatine (9 g/day planned): taken on 6 of the last 14 days, 6 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-13 (Sun) — 250 / 2150 kcal, P 24 C 36 F 2
+- breakfast: Appel 180 g (94 kcal, P 1); Myrtilles 75 g (39 kcal, P 1); Whey proteïnepoeder 30 g (117 kcal, P 23)
 ### 2026-12-12 (Sat) — 2495 / 2150 kcal, P 122 C 344 F 68 — creatine 9 g
 - lunch: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Pannenkoeken (huisgemaakt) 325 g (650 kcal, P 21); Candico bruine cassonade 50 g (195 kcal, P 0)
 - dinner (dinner at home, I cooked): Curry Indien de Madras 250 g (275 kcal, P 14); Basmati 100 g (354 kcal, P 9); Kipfilet (rauw) 250 g (275 kcal, P 58)
@@ -58,15 +60,12 @@ Creatine (9 g/day planned): taken on 6 of the last 14 days, 6 of the last 28. Da
 - nothing logged
 ### 2026-11-30 (Mon) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-11-29 (Sun) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | 6/6 | 2263 | 114 | 83.1 | 2271 | 5.6 | 48 | 79 |
+| 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 5.6 | 48 | 79 |
 | 2026-11-30 | 0/7 | – | – | – | – | – | – | – |
-| 2026-11-23 | 0/1 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
@@ -103,7 +102,7 @@ Estimated 1RM trend per session, last 8 weeks (date: kg):
 Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 
 ## Most-used saved foods (per 100 g/ml)
-- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 3x
+- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 4x
 - lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 3x
 - Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 2x
 - Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 2x
@@ -116,6 +115,8 @@ Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 - Curry Indien de Madras (Delhaize): 110 kcal, P 5.7, C 15, F 2.6, serving 250 g — logged 1x
 - Basmati (BOSTO): 354 kcal, P 9, C 76.9, F 1 — logged 1x
 - Lotus Speculoos Belgische chocolade (Lotus): 497 kcal, P 5.4, C 68.2, F 22, serving 7.35 g — logged 1x
+- Appel: 52 kcal, P 0.3, C 14, F 0.2 — logged 1x
+- Whey proteïnepoeder: 390 kcal, P 78, C 7, F 6 — logged 1x
 
 ## Saved meals
 - Coffee home: 116 kcal, P 7 per portion
