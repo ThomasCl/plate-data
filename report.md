@@ -1,4 +1,4 @@
-# Plate data — generated Monday 2026-12-14 23:45 (Europe/Brussels)
+# Plate data — generated Tuesday 2026-12-15 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
@@ -16,13 +16,15 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 6, weigh-ins: 3, avg intake: 2263 kcal, weight trend: -2.98 kg/week
+- Fully logged days: 7, weigh-ins: 3, avg intake: 2123 kcal, weight trend: -2.98 kg/week
 - Estimated maintenance: 2681 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
 Creatine (9 g/day planned): taken on 8 of the last 14 days, 8 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-15 (Tue) — 0 / 2150 kcal, P 0 C 0 F 0
+- nothing logged
 ### 2026-12-14 (Mon) — 1283 / 2150 kcal, P 85 C 182 F 22 — creatine 9 g
 - lunch: Curry Indien de Madras 250 g (275 kcal, P 14); Basmati 100 g (354 kcal, P 9); Kipfilet (rauw) 250 g (275 kcal, P 58)
 - snack: Banaan 120 g (107 kcal, P 1); Myrtilles 100 g (52 kcal, P 1); Chocolate chip cookies 45 g (220 kcal, P 2)
@@ -60,24 +62,16 @@ Creatine (9 g/day planned): taken on 8 of the last 14 days, 8 of the last 28. Da
 - nothing logged
 ### 2026-12-02 (Wed) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-01 (Tue) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | 1/1 | 1283 | 85 | – | – | – | – | – |
+| 2026-12-14 | 1/2 | 1283 | 85 | – | – | – | – | – |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 5.6 | 48 | 79 |
-| 2026-11-30 | 0/6 | – | – | – | – | – | – | – |
+| 2026-11-30 | 0/5 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
-2026-11-30 17:37 Push (48.0 min, volume 3366 kg)
-  - Bench Press (Barbell): 80x7, 80x8, 80x5
-  - Incline Bench Press (Dumbbell): 24x8, 24x6, 24x7
-  - Cable Fly Crossovers: 4x20, 6x18, 6x14
-  - Overhead Triceps Extension (Cable): 16x14, 16x16, 16x12
-  - Triceps Pushdown: 14x7, 10x10, 10x12
 2026-12-01 19:49 Pull (84.0 min, volume 2434 kg)
   - Seated Cable Row - V Grip (Cable): 20x14, 30x14, 40x10
   - Rear Delt Reverse Fly (Cable): 4x9, 2x11, 2x11
