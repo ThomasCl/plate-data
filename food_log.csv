@@ -73,3 +73,20 @@ date,meal,name,grams,kcal,protein,carbs,fat,fiber,sugar,salt
 2026-12-14,snack,Banaan,120.0,106.8,1.32,27.6,0.36,3.12,14.4,0.0
 2026-12-14,snack,Myrtilles,100.0,52.0,0.7,11.0,0.5,2.4,10.0,0.03
 2026-12-14,snack,Chocolate chip cookies,45.0,220.5,2.48,28.8,10.35,1.12,14.85,0.31
+2026-12-15,lunch,Stokbrood,150.0,397.5,13.5,78.0,3.75,3.75,4.5,1.95
+2026-12-15,lunch,Jonge kaas,40.0,144.0,9.6,0.0,11.6,0.0,0.0,0.72
+2026-12-15,lunch,Gekookte ham,50.0,57.5,9.5,0.5,2.0,0.0,0.5,1.0
+2026-12-15,lunch,Mayonaise,15.0,102.0,0.15,0.15,11.25,0.0,0.15,0.18
+2026-12-15,lunch,"Groenten (sla, tomaat, wortel, komkommer)",60.0,12.0,0.6,1.8,0.12,0.9,1.5,0.0
+2026-12-15,lunch,Coca-Cola,330.0,138.6,0.0,34.98,0.0,0.0,34.98,0.0
+2026-12-15,dinner,Macaroni met ham en kaas,450.0,675.0,33.75,67.5,31.5,4.5,11.25,3.6
+2026-12-15,dinner,Coca-Cola,330.0,138.6,0.0,34.98,0.0,0.0,34.98,0.0
+2026-12-16,lunch,Zalm (gebakken),130.0,267.8,28.6,0.0,16.9,0.0,0.0,0.2
+2026-12-16,lunch,Aardappelpuree,200.0,190.0,4.0,26.0,8.0,2.4,3.0,1.0
+2026-12-16,lunch,Witte botersaus,80.0,160.0,1.2,4.8,15.2,0.0,0.8,0.64
+2026-12-16,lunch,"Geroosterde groenten (aubergine, biet, wortel, witloof)",250.0,150.0,3.75,17.5,7.5,7.5,12.5,0.75
+2026-12-16,lunch,Coca-Cola,330.0,138.6,0.0,34.98,0.0,0.0,34.98,0.0
+2026-12-16,dinner,McDonald's hamburger,400.0,1000.0,50.0,124.0,34.0,8.0,24.0,4.8
+2026-12-16,dinner,McDonald's Chicken McNuggets,150.0,382.5,22.5,25.5,21.0,1.5,0.75,1.5
+2026-12-16,dinner,McDonald's milkshake vanille (klein),270.0,297.0,8.1,48.6,7.29,0.0,43.2,0.32
+2026-12-16,dinner,McDonald's BBQ saus,25.0,45.0,0.25,10.5,0.12,0.0,8.75,0.45
