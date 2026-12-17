@@ -1,9 +1,9 @@
-# Plate data — generated Wednesday 2026-12-16 23:45 (Europe/Brussels)
+# Plate data — generated Thursday 2026-12-17 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (14 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (91 rows).
+- `food_log.csv`: every logged food item, last 180 days (102 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 
@@ -16,16 +16,19 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 8, weigh-ins: 3, avg intake: 2066 kcal, weight trend: -2.98 kg/week
+- Fully logged days: 9, weigh-ins: 3, avg intake: 2129 kcal, weight trend: -2.98 kg/week
 - Estimated maintenance: 2681 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 8 of the last 14 days, 8 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 9 of the last 14 days, 9 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-17 (Thu) — 1851 / 2150 kcal, P 94 C 193 F 76 — body_fat 17.4, steps 137, active_kcal 11.05, resting_kcal 703.42, sleep_h 9.13, resting_hr 46, hrv 60.81 — creatine 9 g
+- lunch: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Myrtilles 100 g (52 kcal, P 1); Banaan 80 g (71 kcal, P 1); Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni 50 g (208 kcal, P 10); Yaourt nature / Natuuryoghurt / Naturjoghurt 200 g (188 kcal, P 7)
+- dinner (dinner at home, I cooked): Chili Sin Carne 270 g (297 kcal, P 12); Basmati 100 g (354 kcal, P 9); Kalfsgehakt (rauw) 250 g (425 kcal, P 48); solo bakken & braden 500gr 20 g (140 kcal, P 0)
 ### 2026-12-16 (Wed) — 2631 / 2150 kcal, P 118 C 292 F 110 — body_fat 17.4, steps 8407, active_kcal 473.26, resting_kcal 2036.7, resting_hr 50, hrv 104.48
 - lunch: Zalm (gebakken) 130 g (268 kcal, P 29); Aardappelpuree 200 g (190 kcal, P 4); Witte botersaus 80 g (160 kcal, P 1); Geroosterde groenten (aubergine, biet, wortel, witloof) 250 g (150 kcal, P 4); Coca-Cola 330 g (139 kcal, P 0)
-- dinner: McDonald's hamburger 400 g (1000 kcal, P 50); McDonald's Chicken McNuggets 150 g (382 kcal, P 22); McDonald's milkshake vanille (klein) 270 g (297 kcal, P 8); McDonald's BBQ saus 25 g (45 kcal, P 0)
+- dinner (dinner out): McDonald's hamburger 400 g (1000 kcal, P 50); McDonald's Chicken McNuggets 150 g (382 kcal, P 22); McDonald's milkshake vanille (klein) 270 g (297 kcal, P 8); McDonald's BBQ saus 25 g (45 kcal, P 0)
 ### 2026-12-15 (Tue) — 1665 / 2150 kcal, P 67 C 218 F 60
 - lunch: Stokbrood 150 g (398 kcal, P 14); Jonge kaas 40 g (144 kcal, P 10); Gekookte ham 50 g (58 kcal, P 10); Mayonaise 15 g (102 kcal, P 0); Groenten (sla, tomaat, wortel, komkommer) 60 g (12 kcal, P 1); Coca-Cola 330 g (139 kcal, P 0)
 - dinner (dinner out): Macaroni met ham en kaas 450 g (675 kcal, P 34); Coca-Cola 330 g (139 kcal, P 0)
@@ -63,15 +66,13 @@ Creatine (9 g/day planned): taken on 8 of the last 14 days, 8 of the last 28. Da
 - nothing logged
 ### 2026-12-04 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-03 (Thu) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | 3/3 | 1860 | 90 | – | 8407 | – | 50 | 104 |
+| 2026-12-14 | 4/4 | 1858 | 91 | – | 4272 | 9.1 | 48 | 83 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 5.6 | 48 | 79 |
-| 2026-11-30 | 0/4 | – | – | – | – | – | – | – |
+| 2026-11-30 | 0/3 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
@@ -94,24 +95,27 @@ Estimated 1RM trend per session, last 8 weeks (date: kg):
 Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 
 ## Most-used saved foods (per 100 g/ml)
-- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 5x
+- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 6x
 - Coca-Cola (Coca-Cola): 42 kcal, P 0, C 10.6, F 0, serving 330 g — logged 5x
-- lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 3x
-- Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 2x
-- Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 2x
+- lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 4x
+- Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 3x
+- Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 3x
+- Basmati (BOSTO): 354 kcal, P 9, C 76.9, F 1 — logged 3x
+- Yaourt nature / Natuuryoghurt / Naturjoghurt (Oikos): 94 kcal, P 3.4, C 4.4, F 7, serving 100 g — logged 2x
+- Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni (Quaker): 416 kcal, P 21, C 35, F 17, serving 30 g — logged 2x
 - Curry Indien de Madras (Delhaize): 110 kcal, P 5.7, C 15, F 2.6, serving 250 g — logged 2x
-- Basmati (BOSTO): 354 kcal, P 9, C 76.9, F 1 — logged 2x
-- Yaourt nature / Natuuryoghurt / Naturjoghurt (Oikos): 94 kcal, P 3.4, C 4.4, F 7, serving 100 g — logged 1x
-- Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni (Quaker): 416 kcal, P 21, C 35, F 17, serving 30 g — logged 1x
+- Banaan: 89 kcal, P 1.1, C 23, F 0.3 — logged 2x
 - Banane (Delhaize): 0 kcal, P 0, C 0, F 0 — logged 1x
 - Cappuccino (halfvolle melk): 37 kcal, P 2.5, C 3.7, F 1.3, serving 1 g — logged 1x
 - Coca cola zero sugar (Coca-Cola): 0 kcal, P 0, C 0, F 0, serving 330 g — logged 1x
 - Lotus Speculoos Belgische chocolade (Lotus): 497 kcal, P 5.4, C 68.2, F 22, serving 7.35 g — logged 1x
 - Appel: 52 kcal, P 0.3, C 14, F 0.2 — logged 1x
 - Whey proteïnepoeder: 390 kcal, P 78, C 7, F 6 — logged 1x
-- Banaan: 89 kcal, P 1.1, C 23, F 0.3 — logged 1x
+- Chili Sin Carne (Delhaize): 110 kcal, P 4.6, C 16, F 2.8, serving 540 g — logged 1x
+- solo bakken & braden 500gr (Solo): 701 kcal, P 0.5, C 0.5, F 79, serving 20 g — logged 1x
 
 ## Saved meals
+- Chili con carne: 1216 kcal, P 69 per portion
 - Coffee home: 116 kcal, P 7 per portion
 - Curry Madras: 904 kcal, P 81 per portion
 - Work cappuccino: 0 kcal, P 0 per portion
