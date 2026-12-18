@@ -1,9 +1,9 @@
-# Plate data — generated Thursday 2026-12-17 23:45 (Europe/Brussels)
+# Plate data — generated Friday 2026-12-18 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (14 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (102 rows).
+- `food_log.csv`: every logged food item, last 180 days (105 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 
@@ -16,13 +16,15 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 9, weigh-ins: 3, avg intake: 2129 kcal, weight trend: -2.98 kg/week
+- Fully logged days: 10, weigh-ins: 3, avg intake: 2101 kcal, weight trend: -2.98 kg/week
 - Estimated maintenance: 2681 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 9 of the last 14 days, 9 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 10 of the last 14 days, 10 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-18 (Fri) — 594 / 2150 kcal, P 30 C 56 F 27 — creatine 9 g
+- lunch: Eieren (roerei) 165 g (236 kcal, P 21); Boter 10 g (74 kcal, P 0); Wit broodje (klein) 105 g (284 kcal, P 9)
 ### 2026-12-17 (Thu) — 1851 / 2150 kcal, P 94 C 193 F 76 — body_fat 17.4, steps 137, active_kcal 11.05, resting_kcal 703.42, sleep_h 9.13, resting_hr 46, hrv 60.81 — creatine 9 g
 - lunch: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Myrtilles 100 g (52 kcal, P 1); Banaan 80 g (71 kcal, P 1); Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni 50 g (208 kcal, P 10); Yaourt nature / Natuuryoghurt / Naturjoghurt 200 g (188 kcal, P 7)
 - dinner (dinner at home, I cooked): Chili Sin Carne 270 g (297 kcal, P 12); Basmati 100 g (354 kcal, P 9); Kalfsgehakt (rauw) 250 g (425 kcal, P 48); solo bakken & braden 500gr 20 g (140 kcal, P 0)
@@ -64,15 +66,13 @@ Creatine (9 g/day planned): taken on 9 of the last 14 days, 9 of the last 28. Da
 - nothing logged
 ### 2026-12-05 (Sat) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
-### 2026-12-04 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | 4/4 | 1858 | 91 | – | 4272 | 9.1 | 48 | 83 |
+| 2026-12-14 | 5/5 | 1605 | 79 | – | 4272 | 9.1 | 48 | 83 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 5.6 | 48 | 79 |
-| 2026-11-30 | 0/3 | – | – | – | – | – | – | – |
+| 2026-11-30 | 0/2 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
