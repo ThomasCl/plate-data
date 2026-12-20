@@ -1,4 +1,4 @@
-# Plate data — generated Saturday 2026-12-19 23:45 (Europe/Brussels)
+# Plate data — generated Sunday 2026-12-20 14:00 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
@@ -23,6 +23,8 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten.
 Creatine (9 g/day planned): taken on 10 of the last 14 days, 10 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-20 (Sun) — 0 / 2150 kcal, P 0 C 0 F 0 — body_fat 17.3, steps 126, active_kcal 15.55, hrv 68.39
+- nothing logged
 ### 2026-12-19 (Sat) — 0 / 2150 kcal, P 0 C 0 F 0 — body_fat 17.3, steps 2455, active_kcal 131.62, resting_kcal 1220.25, resting_hr 58, hrv 65.16
 - nothing logged
 ### 2026-12-18 (Fri) — 594 / 2150 kcal, P 30 C 56 F 27 — creatine 9 g
@@ -64,15 +66,12 @@ Creatine (9 g/day planned): taken on 10 of the last 14 days, 10 of the last 28. 
 - lunch: Yaourt nature / Natuuryoghurt / Naturjoghurt 200 g (188 kcal, P 7); Myrtilles 100 g (52 kcal, P 1); Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni 60 g (249 kcal, P 13)
 - dinner (dinner at home, cook not noted): Gratin dauphinois 100 g (130 kcal, P 2); Aardappelpuree 100 g (95 kcal, P 2); Varken/kalfsgehakt (rauw) 200 g (460 kcal, P 36); Emmental geraspt 50 g (190 kcal, P 14)
 - snack: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Myrtilles 150 g (78 kcal, P 1); Banane 100 g (0 kcal, P 0)
-### 2026-12-06 (Sun) — 0 / 2150 kcal, P 0 C 0 F 0
-- nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | 5/6 | 1605 | 79 | – | 3666 | 9.1 | 51 | 77 |
+| 2026-12-14 | 5/7 | 1605 | 79 | – | 2781 | 9.1 | 51 | 75 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 5.6 | 48 | 79 |
-| 2026-11-30 | 0/1 | – | – | – | – | – | – | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
