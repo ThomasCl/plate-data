@@ -1,9 +1,9 @@
-# Plate data — generated Monday 2026-12-21 16:16 (Europe/Brussels)
+# Plate data — generated Monday 2026-12-21 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
 - `daily.csv`: one row per day (31 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (115 rows).
+- `food_log.csv`: every logged food item, last 180 days (117 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `day_complete` in daily.csv is 1 when I marked the day fully logged, 0 when I marked it incomplete, and empty when I didn't say.
 
@@ -23,9 +23,10 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `
 Creatine (9 g/day planned): taken on 9 of the last 14 days, 10 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
-### 2026-12-21 (Mon) — 1391 / 2150 kcal, P 31 C 179 F 60 — steps 2005, active_kcal 184.82, resting_kcal 1295.27, sleep_h 6.64, resting_hr 63, hrv 89.39
+### 2026-12-21 (Mon) — 2334 / 2150 kcal, P 70 C 309 F 89 — steps 4849, active_kcal 266.95, resting_kcal 1930.78, sleep_h 6.64, resting_hr 63, hrv 81.02
 - breakfast: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Chocolate chip cookies 54 g (268 kcal, P 3)
 - lunch: White bread 60 g (160 kcal, P 5); Camembert Président 40 g (119 kcal, P 8); White bread 30 g (80 kcal, P 3); Nutella 15 g (81 kcal, P 1); Coca-Cola 330 g (139 kcal, P 0)
+- dinner (dinner at home, I cooked): Butter chicken 250 g (412 kcal, P 25); Basmati 150 g (531 kcal, P 14)
 - snack: Biscuit with moka 100 g (429 kcal, P 5)
 ### 2026-12-20 (Sun) — 0 / 2150 kcal, P 0 C 0 F 0 — body_fat 17.3, steps 126, active_kcal 15.55, hrv 68.39
 - nothing logged
@@ -70,7 +71,7 @@ Creatine (9 g/day planned): taken on 9 of the last 14 days, 10 of the last 28. D
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 1/1 | 1391 | 31 | – | 2005 | 6.6 | 63 | 89 |
+| 2026-12-21 | 1/1 | 2334 | 70 | – | 4849 | 6.6 | 63 | 81 |
 | 2026-12-14 | 5/7 | 1605 | 79 | 81.9 | 2781 | 8.2 | 51 | 75 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 6.0 | 48 | 79 |
 | 2026-11-30 | 0/7 | – | – | – | – | 6.6 | – | – |
@@ -103,7 +104,7 @@ Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 - lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 5x
 - Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 4x
 - Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 4x
-- Basmati (BOSTO): 354 kcal, P 9, C 76.9, F 1 — logged 3x
+- Basmati (BOSTO): 354 kcal, P 9, C 76.9, F 1 — logged 4x
 - Yaourt nature / Natuuryoghurt / Naturjoghurt (Oikos): 94 kcal, P 3.4, C 4.4, F 7, serving 100 g — logged 2x
 - Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni (Quaker): 416 kcal, P 21, C 35, F 17, serving 30 g — logged 2x
 - Curry Indien de Madras (Delhaize): 110 kcal, P 5.7, C 15, F 2.6, serving 250 g — logged 2x
