@@ -1,9 +1,9 @@
-# Plate data — generated Monday 2026-12-21 23:45 (Europe/Brussels)
+# Plate data — generated Tuesday 2026-12-22 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
-- `daily.csv`: one row per day (31 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (117 rows).
+- `daily.csv`: one row per day (32 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
+- `food_log.csv`: every logged food item, last 180 days (122 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `day_complete` in daily.csv is 1 when I marked the day fully logged, 0 when I marked it incomplete, and empty when I didn't say.
 
@@ -16,14 +16,16 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 10, weigh-ins: 4, avg intake: 2101 kcal, weight trend: -1.3 kg/week
-- Estimated maintenance: 2672 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
-- Suggested target for the goal rate: 2100 kcal (current target 2150)
+- Fully logged days: 11, weigh-ins: 4, avg intake: 2122 kcal, weight trend: -1.3 kg/week
+- Estimated maintenance: 2676 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
+- Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 9 of the last 14 days, 10 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 8 of the last 14 days, 10 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
-### 2026-12-21 (Mon) — 2334 / 2150 kcal, P 70 C 309 F 89 — steps 4849, active_kcal 266.95, resting_kcal 1930.78, sleep_h 6.64, resting_hr 63, hrv 81.02
+### 2026-12-22 (Tue) — 589 / 2150 kcal, P 20 C 63 F 28 — weight 82.2, body_fat 17.2, steps 3057, active_kcal 164.15, resting_kcal 1127.3, sleep_h 8.75, resting_hr 63.5, hrv 72.86
+- lunch: Bread, sliced 120 g (318 kcal, P 11); Lettuce 20 g (3 kcal, P 0); Carrot 30 g (12 kcal, P 0); Camembert 40 g (120 kcal, P 8); Mayonnaise 20 g (136 kcal, P 0)
+### 2026-12-21 (Mon) — 2334 / 2150 kcal, P 70 C 309 F 89 — steps 4849, active_kcal 266.95, resting_kcal 1930.78, sleep_h 6.64, resting_hr 63, hrv 81.02 — marked complete
 - breakfast: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Chocolate chip cookies 54 g (268 kcal, P 3)
 - lunch: White bread 60 g (160 kcal, P 5); Camembert Président 40 g (119 kcal, P 8); White bread 30 g (80 kcal, P 3); Nutella 15 g (81 kcal, P 1); Coca-Cola 330 g (139 kcal, P 0)
 - dinner (dinner at home, I cooked): Butter chicken 250 g (412 kcal, P 25); Basmati 150 g (531 kcal, P 14)
@@ -63,29 +65,19 @@ Creatine (9 g/day planned): taken on 9 of the last 14 days, 10 of the last 28. D
 ### 2026-12-09 (Wed) — 1648 / 2150 kcal, P 75 C 220 F 48 — weight 82.5, body_fat 17.4, steps 746, active_kcal 43.74, resting_kcal 619.8, sleep_h 4.48, hrv 69.61 — creatine 9 g
 - lunch: Witte rijst (gekookt) 250 g (325 kcal, P 7); Thaise groene curry met kip 300 g (375 kcal, P 27); Volkoren brood 100 g (240 kcal, P 10); Coca-Cola Zero 330 g (1 kcal, P 0)
 - dinner (dinner out): Witte rijst (gekookt) 200 g (260 kcal, P 5); Thaise groene curry met kip 250 g (312 kcal, P 22); Zoete aardappel (gekookt) 150 g (135 kcal, P 3)
-### 2026-12-08 (Tue) — 3115 / 2150 kcal, P 147 C 273 F 160 — creatine 9 g
-- lunch: Coca-Cola Zero 330 g (1 kcal, P 0); Volkoren brood 70 g (168 kcal, P 7); Varken/kalfsgehakt (rauw) 200 g (460 kcal, P 36); Gratin dauphinois 100 g (130 kcal, P 2); Aardappelpuree 100 g (95 kcal, P 2); Emmental geraspt 50 g (190 kcal, P 14)
-- dinner (dinner at home, cook not noted): Coca-Cola 330 g (139 kcal, P 0); Kippengehakt (rauw) 333 g (500 kcal, P 60); Gratin dauphinois 333 g (433 kcal, P 8); Aardappelpuree 200 g (190 kcal, P 4)
-- snack: Cappuccino (halfvolle melk) 180 g (67 kcal, P 4); Melkchocolade 100 g (540 kcal, P 7); Peer 170 g (97 kcal, P 1); Banaan 120 g (107 kcal, P 1)
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 1/1 | 2334 | 70 | – | 4849 | 6.6 | 63 | 81 |
+| 2026-12-21 | 2/2 | 1462 | 45 | 82.2 | 3953 | 7.7 | 63 | 77 |
 | 2026-12-14 | 5/7 | 1605 | 79 | 81.9 | 2781 | 8.2 | 51 | 75 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 6.0 | 48 | 79 |
 | 2026-11-30 | 0/7 | – | – | – | – | 6.6 | – | – |
 | 2026-11-23 | 0/7 | – | – | – | – | 7.4 | – | – |
-| 2026-11-16 | 0/2 | – | – | – | 13767 | 8.8 | 64 | – |
+| 2026-11-16 | 0/2 | – | – | – | 10780 | 8.8 | 66 | – |
 
 
 Gym workouts, last 14 days (warm-ups excluded, weights in kg):
-2026-12-07 18:08 Push (42.0 min, volume 3580 kg)
-  - Bench Press (Barbell): 80x10, 84x7, 84x5
-  - Incline Bench Press (Dumbbell): 24x7, 24x8, 24x7
-  - Cable Fly Crossovers: 6x16, 6x18, 6x16
-  - Overhead Triceps Extension (Cable): 16x20, 16x12, 16x7
-  - Triceps Pushdown: 10x11, 10x11, 10x10
 Workouts in last 8 weeks: 3
 Estimated 1RM trend per session, last 8 weeks (date: kg):
   - Bench Press (Barbell): 11-30: 101, 12-07: 107
