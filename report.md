@@ -1,8 +1,8 @@
-# Plate data — generated Thursday 2026-12-24 23:45 (Europe/Brussels)
+# Plate data — generated Friday 2026-12-25 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
-- `daily.csv`: one row per day (34 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
+- `daily.csv`: one row per day (35 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
 - `food_log.csv`: every logged food item, last 180 days (122 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `day_complete` in daily.csv is 1 when I marked the day fully logged, 0 when I marked it incomplete, and empty when I didn't say.
@@ -20,9 +20,11 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `
 - Estimated maintenance: 2682 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 6 of the last 14 days, 10 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 5 of the last 14 days, 10 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-25 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
+- nothing logged
 ### 2026-12-24 (Thu) — 0 / 2150 kcal, P 0 C 0 F 0
 - nothing logged
 ### 2026-12-23 (Wed) — 0 / 2150 kcal, P 0 C 0 F 0 — weight 82.6, body_fat 17.4, steps 5852, active_kcal 364.12, resting_kcal 1909.31, sleep_h 8.05, resting_hr 61.5, hrv 58.87
@@ -60,14 +62,11 @@ Creatine (9 g/day planned): taken on 6 of the last 14 days, 10 of the last 28. D
 - lunch: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Pannenkoeken (huisgemaakt) 325 g (650 kcal, P 21); Candico bruine cassonade 50 g (195 kcal, P 0)
 - dinner (dinner at home, I cooked): Curry Indien de Madras 250 g (275 kcal, P 14); Basmati 100 g (354 kcal, P 9); Kipfilet (rauw) 250 g (275 kcal, P 58)
 - snack: lait demi-écrémé 150 g (69 kcal, P 5); Myrtilles 100 g (52 kcal, P 1); Vanille-ijs 200 g (400 kcal, P 7); Lotus Speculoos Belgische chocolade 22 g (109 kcal, P 1)
-### 2026-12-11 (Fri) — 1621 / 2150 kcal, P 87 C 211 F 33 — weight 82.5, body_fat 17.4, steps 447, active_kcal 20.06, resting_kcal 717.52, sleep_h 7.74, hrv 83.67 — creatine 9 g
-- lunch: Coca cola zero sugar 330 g (1 kcal, P 0); Kippenbrochette (gegrild) 120 g (198 kcal, P 31); Gekookte krieltjes 300 g (240 kcal, P 6); Wortelen (gekookt) 120 g (42 kcal, P 1); Bruine saus / jus 100 g (50 kcal, P 1)
-- dinner (dinner at home, cook not noted): Spaghetti (gekookt) 400 g (632 kcal, P 23); Bolognaisesaus 300 g (330 kcal, P 24); Rode wijn 150 g (128 kcal, P 0); Cappuccino (halfvolle melk) 2 g (1 kcal, P 0)
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 2/4 | 1462 | 45 | 82.4 | 4586 | 7.7 | 63 | 71 |
+| 2026-12-21 | 2/5 | 1462 | 45 | 82.4 | 4586 | 7.7 | 63 | 71 |
 | 2026-12-14 | 5/7 | 1605 | 79 | 81.9 | 2781 | 8.2 | 51 | 75 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 6.0 | 48 | 79 |
 | 2026-11-30 | 0/7 | – | – | – | – | 6.6 | – | – |
