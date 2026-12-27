@@ -1,9 +1,9 @@
-# Plate data — generated Saturday 2026-12-26 23:45 (Europe/Brussels)
+# Plate data — generated Sunday 2026-12-27 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
-- `daily.csv`: one row per day (36 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (132 rows).
+- `daily.csv`: one row per day (37 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
+- `food_log.csv`: every logged food item, last 180 days (141 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `day_complete` in daily.csv is 1 when I marked the day fully logged, 0 when I marked it incomplete, and empty when I didn't say.
 
@@ -16,13 +16,17 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 11, weigh-ins: 6, avg intake: 2122 kcal, weight trend: -0.48 kg/week
+- Fully logged days: 12, weigh-ins: 7, avg intake: 2205 kcal, weight trend: -0.26 kg/week
 - Estimated maintenance: 2688 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 5 of the last 14 days, 11 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 5 of the last 14 days, 12 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2026-12-27 (Sun) — 2820 / 2150 kcal, P 104 C 492 F 65 — creatine 9 g — water 500 ml
+- breakfast: lait demi-écrémé 175 g (80 kcal, P 6); Banaan 120 g (107 kcal, P 1); Frozen raspberries 75 g (29 kcal, P 1)
+- lunch: Bread 90 g (230 kcal, P 8); Ham 25 g (36 kcal, P 5); Camembert 25 g (75 kcal, P 5); Quiche 180 g (486 kcal, P 18)
+- dinner: Sushi, assorted (average) 1000 g (1500 kcal, P 60); Coca-Cola 660 g (277 kcal, P 0)
 ### 2026-12-26 (Sat) — 3115 / 2150 kcal, P 169 C 247 F 159 — weight 83, body_fat 17.8, steps 4955, active_kcal 337.41, resting_kcal 1940.31, sleep_h 7.32, resting_hr 58.5, hrv 87.68 — marked complete — water 750 ml
 - dinner (dinner out): McDonald's hamburger 400 g (1052 kcal, P 53); McDonald's chicken nuggets 160 g (474 kcal, P 25); Coca-Cola 330 g (139 kcal, P 0)
 - snack: Lamb chops 120 g (300 kcal, P 30); Chicken pieces, herb-seasoned 100 g (165 kcal, P 31); Small sausage 40 g (120 kcal, P 6); Sliced semi-hard cheese 60 g (214 kcal, P 15); Cooking oil/butter in pan 8 g (57 kcal, P 0); Seasoned breaded patty 40 g (92 kcal, P 3); Lays pickles 100 g (503 kcal, P 6)
@@ -58,14 +62,11 @@ Creatine (9 g/day planned): taken on 5 of the last 14 days, 11 of the last 28. D
 - lunch: Curry Indien de Madras 250 g (275 kcal, P 14); Basmati 100 g (354 kcal, P 9); Kipfilet (rauw) 250 g (275 kcal, P 58)
 - dinner (dinner out): nothing logged
 - snack: Banaan 120 g (107 kcal, P 1); Myrtilles 100 g (52 kcal, P 1); Chocolate chip cookies 45 g (220 kcal, P 2)
-### 2026-12-13 (Sun) — 250 / 2150 kcal, P 24 C 36 F 2 — sleep_h 6.05 — creatine 9 g
-- breakfast: Appel 180 g (94 kcal, P 1); Myrtilles 75 g (39 kcal, P 1); Whey proteïnepoeder 30 g (117 kcal, P 23)
-- dinner (dinner at home, I cooked): nothing logged
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 3/6 | 2013 | 86 | 82.6 | 4678 | 7.6 | 62 | 75 |
+| 2026-12-21 | 4/7 | 2215 | 91 | 82.6 | 4678 | 7.6 | 62 | 75 |
 | 2026-12-14 | 5/7 | 1605 | 79 | 81.9 | 2781 | 8.2 | 51 | 75 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 6.0 | 48 | 79 |
 | 2026-11-30 | 0/7 | – | – | – | – | 6.6 | – | – |
@@ -87,16 +88,16 @@ Estimated 1RM trend per session, last 8 weeks (date: kg):
 Workouts in the last 4 weeks: 3. Full set-by-set history is in `workouts.csv`.
 
 ## Most-used saved foods (per 100 g/ml)
-- Coca-Cola (Coca-Cola): 42 kcal, P 0, C 10.6, F 0, serving 330 g — logged 7x
+- Coca-Cola (Coca-Cola): 42 kcal, P 0, C 10.6, F 0, serving 330 g — logged 8x
 - Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 6x
-- lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 5x
+- lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 6x
 - Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 4x
 - Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 4x
 - Basmati (BOSTO): 354 kcal, P 9, C 76.9, F 1 — logged 4x
+- Banaan: 89 kcal, P 1.1, C 23, F 0.3 — logged 3x
 - Yaourt nature / Natuuryoghurt / Naturjoghurt (Oikos): 94 kcal, P 3.4, C 4.4, F 7, serving 100 g — logged 2x
 - Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni (Quaker): 416 kcal, P 21, C 35, F 17, serving 30 g — logged 2x
 - Curry Indien de Madras (Delhaize): 110 kcal, P 5.7, C 15, F 2.6, serving 250 g — logged 2x
-- Banaan: 89 kcal, P 1.1, C 23, F 0.3 — logged 2x
 - Banane (Delhaize): 0 kcal, P 0, C 0, F 0 — logged 1x
 - Cappuccino (halfvolle melk): 37 kcal, P 2.5, C 3.7, F 1.3, serving 1 g — logged 1x
 - Coca cola zero sugar (Coca-Cola): 0 kcal, P 0, C 0, F 0, serving 330 g — logged 1x
