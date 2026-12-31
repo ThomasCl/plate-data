@@ -1,9 +1,9 @@
-# Plate data — generated Wednesday 2026-12-30 23:45 (Europe/Brussels)
+# Plate data — generated Thursday 2026-12-31 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
-- `daily.csv`: one row per day (40 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
-- `food_log.csv`: every logged food item, last 180 days (159 rows).
+- `daily.csv`: one row per day (41 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
+- `food_log.csv`: every logged food item, last 180 days (169 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `day_complete` in daily.csv is 1 when I marked the day fully logged, 0 when I marked it incomplete, and empty when I didn't say.
 
@@ -16,16 +16,20 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 15, weigh-ins: 7, avg intake: 2295 kcal, weight trend: -0.26 kg/week
-- Estimated maintenance: 2688 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
+- Fully logged days: 16, weigh-ins: 7, avg intake: 2269 kcal, weight trend: -0.26 kg/week
+- Estimated maintenance: 2695 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
 - Suggested target for the goal rate: 2150 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 5 of the last 14 days, 13 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 5 of the last 14 days, 14 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
-### 2026-12-30 (Wed) — 1880 / 2150 kcal, P 62 C 229 F 76 — water 750 ml
+### 2026-12-31 (Thu) — 1117 / 2150 kcal, P 23 C 176 F 37 — weight 83.5, body_fat 18, steps 2371, active_kcal 105.83, resting_kcal 1065.67, sleep_h 5.1, resting_hr 55.5, hrv 73.58 — creatine 9 g — water 750 ml
+- lunch: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Pain au chocolat 75 g (308 kcal, P 6); Ronde rozijnenkoek (round raisin bun) 80 g (248 kcal, P 6); Mars bar 51 g (116 kcal, P 1); Twix bar 50 g (125 kcal, P 1)
+- dinner (dinner out): nothing logged
+- snack: Banaan 118 g (105 kcal, P 1); Myrtilles 75 g (39 kcal, P 1); Mango 100 g (60 kcal, P 1)
+### 2026-12-30 (Wed) — 1880 / 2150 kcal, P 62 C 229 F 76 — sleep_h 6.89 — marked complete — water 1500 ml
 - breakfast: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0)
-- dinner: Spaghetti bolognaise (2 plates; estimated, as yesterday’s portion details aren’t available) 700 g (980 kcal, P 46)
+- dinner (dinner at home, I cooked): Spaghetti bolognaise (2 plates; estimated, as yesterday’s portion details aren’t available) 700 g (980 kcal, P 46)
 - snack: Heinz Tomato Ketchup 75 g (375 kcal, P 4); Petits-beurre chocolat au lait 80 g (409 kcal, P 6)
 ### 2026-12-29 (Tue) — 3606 / 2150 kcal, P 88 C 462 F 155 — steps 6431, active_kcal 372.03, resting_kcal 1504.95, sleep_h 8.08, resting_hr 51, hrv 62.29 — creatine 9 g — marked complete — water 1500 ml
 - lunch: Banaan 118 g (105 kcal, P 1); Raspberries 100 g (52 kcal, P 1); Cashew nuts 50 g (276 kcal, P 9)
@@ -60,14 +64,11 @@ Creatine (9 g/day planned): taken on 5 of the last 14 days, 13 of the last 28. D
 - nothing logged
 ### 2026-12-18 (Fri) — 594 / 2150 kcal, P 30 C 56 F 27 — creatine 9 g
 - lunch: Eieren (roerei) 165 g (236 kcal, P 21); Boter 10 g (74 kcal, P 0); Wit broodje (klein) 105 g (284 kcal, P 9)
-### 2026-12-17 (Thu) — 1851 / 2150 kcal, P 94 C 193 F 76 — weight 81.9, body_fat 17.3, steps 137, active_kcal 11.05, resting_kcal 703.42, sleep_h 9.13, resting_hr 46, hrv 60.81 — creatine 9 g
-- lunch: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Myrtilles 100 g (52 kcal, P 1); Banaan 80 g (71 kcal, P 1); Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni 50 g (208 kcal, P 10); Yaourt nature / Natuuryoghurt / Naturjoghurt 200 g (188 kcal, P 7)
-- dinner (dinner at home, I cooked): Chili Sin Carne 270 g (297 kcal, P 12); Basmati 100 g (354 kcal, P 9); Kalfsgehakt (rauw) 250 g (425 kcal, P 48); solo bakken & braden 500gr 20 g (140 kcal, P 0)
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | 3/3 | 2344 | 70 | – | 4216 | 8.3 | 53 | 70 |
+| 2026-12-28 | 4/4 | 2037 | 58 | 83.5 | 3601 | 7.2 | 54 | 71 |
 | 2026-12-21 | 4/7 | 2215 | 91 | 82.6 | 4678 | 7.5 | 62 | 75 |
 | 2026-12-14 | 5/7 | 1605 | 79 | 81.9 | 2781 | 8.2 | 51 | 75 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 6.0 | 48 | 79 |
@@ -90,13 +91,13 @@ Estimated 1RM trend per session, last 8 weeks (date: kg):
 Workouts in the last 4 weeks: 1. Full set-by-set history is in `workouts.csv`.
 
 ## Most-used saved foods (per 100 g/ml)
+- lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 8x
 - Coca-Cola (Coca-Cola): 42 kcal, P 0, C 10.6, F 0, serving 330 g — logged 8x
-- lait demi-écrémé (Belhaize): 46 kcal, P 3.3, C 4.8, F 1.5, serving 100 g — logged 7x
-- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 6x
-- Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 5x
-- Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 5x
+- Myrtilles (Delhaize): 52 kcal, P 0.7, C 11, F 0.5, serving 100 g — logged 7x
+- Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 (Starbucks): 0 kcal, P 0, C 0, F 0 — logged 6x
+- Sucre Morceaux Dur (Tirlemont): 400 kcal, P 0, C 100, F 0, serving 6 g — logged 6x
+- Banaan: 89 kcal, P 1.1, C 23, F 0.3 — logged 5x
 - Basmati (BOSTO): 354 kcal, P 9, C 76.9, F 1 — logged 4x
-- Banaan: 89 kcal, P 1.1, C 23, F 0.3 — logged 4x
 - Yaourt nature / Natuuryoghurt / Naturjoghurt (Oikos): 94 kcal, P 3.4, C 4.4, F 7, serving 100 g — logged 2x
 - Cruesli Protein Salted Caramel &amp;amp;amp;amp; Browni (Quaker): 416 kcal, P 21, C 35, F 17, serving 30 g — logged 2x
 - Cappuccino (halfvolle melk): 37 kcal, P 2.5, C 3.7, F 1.3, serving 1 g — logged 2x
