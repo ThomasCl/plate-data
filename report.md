@@ -1,8 +1,8 @@
-# Plate data — generated Thursday 2026-12-31 23:45 (Europe/Brussels)
+# Plate data — generated Friday 2027-01-01 23:45 (Europe/Brussels)
 
 Personal calorie, body and training tracker. Files in this folder:
 - `report.md` (this file): profile, targets, estimates, the last 14 days in detail, trends, training.
-- `daily.csv`: one row per day (41 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
+- `daily.csv`: one row per day (42 days): intake, targets, weight, steps, sleep, resting HR, HRV, ...
 - `food_log.csv`: every logged food item, last 180 days (169 rows).
 - `workouts.csv`: every logged gym set from Hevy (129 rows).
 Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `day_complete` in daily.csv is 1 when I marked the day fully logged, 0 when I marked it incomplete, and empty when I didn't say.
@@ -16,13 +16,15 @@ Days with 0 items logged mean nothing was tracked, not that nothing was eaten. `
 - Weight goal: -0.5 kg/week
 
 ## Energy estimate (last 28 days, excluding today)
-- Fully logged days: 16, weigh-ins: 7, avg intake: 2269 kcal, weight trend: -0.26 kg/week
-- Estimated maintenance: 2695 kcal (low confidence; a formula (age, height, weight, activity), until there's enough data)
-- Suggested target for the goal rate: 2150 kcal (current target 2150)
+- Fully logged days: 17, weigh-ins: 8, avg intake: 2202 kcal, weight trend: -0.03 kg/week
+- Estimated maintenance: 2237 kcal (medium confidence; your logged intake and weight trend)
+- Suggested target for the goal rate: 1850 kcal (current target 2150)
 
-Creatine (9 g/day planned): taken on 5 of the last 14 days, 14 of the last 28. Days without a check may just be unticked.
+Creatine (9 g/day planned): taken on 4 of the last 14 days, 14 of the last 28. Days without a check may just be unticked.
 
 ## Last 14 days in detail
+### 2027-01-01 (Fri) — 0 / 2150 kcal, P 0 C 0 F 0
+- nothing logged
 ### 2026-12-31 (Thu) — 1117 / 2150 kcal, P 23 C 176 F 37 — weight 83.5, body_fat 18, steps 2371, active_kcal 105.83, resting_kcal 1065.67, sleep_h 5.1, resting_hr 55.5, hrv 73.58 — creatine 9 g — water 750 ml
 - lunch: Capsules STARBUCKS® BY NESPRESSO PUMPLKIN SPICE x10 100 g (0 kcal, P 0); lait demi-écrémé 200 g (92 kcal, P 7); Sucre Morceaux Dur 6 g (24 kcal, P 0); Pain au chocolat 75 g (308 kcal, P 6); Ronde rozijnenkoek (round raisin bun) 80 g (248 kcal, P 6); Mars bar 51 g (116 kcal, P 1); Twix bar 50 g (125 kcal, P 1)
 - dinner (dinner out): nothing logged
@@ -62,13 +64,11 @@ Creatine (9 g/day planned): taken on 5 of the last 14 days, 14 of the last 28. D
 - nothing logged
 ### 2026-12-19 (Sat) — 0 / 2150 kcal, P 0 C 0 F 0 — body_fat 17.3, steps 2455, active_kcal 131.62, resting_kcal 1220.25, resting_hr 58, hrv 65.16
 - nothing logged
-### 2026-12-18 (Fri) — 594 / 2150 kcal, P 30 C 56 F 27 — creatine 9 g
-- lunch: Eieren (roerei) 165 g (236 kcal, P 21); Boter 10 g (74 kcal, P 0); Wit broodje (klein) 105 g (284 kcal, P 9)
 
 ## Weekly averages (last 12 weeks; logged days only for intake)
 | week starting | days logged | avg kcal | avg protein | avg weight | avg steps | avg sleep h | avg resting HR | avg HRV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | 4/4 | 2037 | 58 | 83.5 | 3601 | 7.2 | 54 | 71 |
+| 2026-12-28 | 4/5 | 2037 | 58 | 83.5 | 3601 | 7.2 | 54 | 71 |
 | 2026-12-21 | 4/7 | 2215 | 91 | 82.6 | 4678 | 7.5 | 62 | 75 |
 | 2026-12-14 | 5/7 | 1605 | 79 | 81.9 | 2781 | 8.2 | 51 | 75 |
 | 2026-12-07 | 7/7 | 1975 | 101 | 83.1 | 2271 | 6.0 | 48 | 79 |
